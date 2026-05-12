@@ -1,0 +1,18 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 52px;
+}
+
+.header .logo {
+  float: none;
+}
+
+.header .gnb {
+  float: none;
+}
+
+.header .gnb li {
+  float: none;
+}
